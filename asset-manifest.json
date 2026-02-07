@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Nikita1427/React_Project.git/static/css/main.a1324710.css",
+    "main.js": "/Nikita1427/React_Project.git/static/js/main.29e934e1.js",
+    "static/js/453.76d4fb54.chunk.js": "/Nikita1427/React_Project.git/static/js/453.76d4fb54.chunk.js",
+    "index.html": "/Nikita1427/React_Project.git/index.html",
+    "main.a1324710.css.map": "/Nikita1427/React_Project.git/static/css/main.a1324710.css.map",
+    "main.29e934e1.js.map": "/Nikita1427/React_Project.git/static/js/main.29e934e1.js.map",
+    "453.76d4fb54.chunk.js.map": "/Nikita1427/React_Project.git/static/js/453.76d4fb54.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1324710.css",
+    "static/js/main.29e934e1.js"
+  ]
+}
